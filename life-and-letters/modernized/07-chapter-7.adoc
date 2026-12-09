@@ -93,17 +93,17 @@ In a postscript to one addressed to John Pemberton, she says, (10th mo.,
 when it shall please our great Master to set you at liberty--till when,
 may patience and holy stability be your covering and girdle,
 that so you may return with a clear evidence of
-having "`finished the work`" assigned you,
+having '`finished the work`' assigned you,
 and in the right time.
 Which I can say with humble thankfulness, is in some degree my experience,
 though I am sensible I have not been fitted for great things,
-and am "`an unprofitable servant.`"
+and am '`an unprofitable servant.`'
 The reward of Peace is more than adequate to the
 exercise I have undergone for the sake thereof.
 So, dear friend,
 be encouraged through all to look to that good hand which has hitherto supported us,
 and is able to keep us to the end.
-I am now quietly sealed in your front parlour, with your beloved wife,
+I am now quietly seated in your front parlour, with your beloved wife,
 who is about as well as common, and received me very kindly into her house,
 though she appeared not a little disappointed at not receiving you
 also--yet she bears it with becoming patience and resignation.
@@ -181,7 +181,7 @@ In the evening kneeled.
 10th--Second day.
 Was at the select meeting.
 Mentioned the black people`'s having leave of
-their masters in a morning for attending meeting.
+their masters in a morning for attending meeting.`"
 
 Eleventh month 14th,
 she was comforted beyond expression by the reception of
@@ -230,7 +230,7 @@ and wish to honour it as such.
 The affectionate part in us fabricates a strong resemblance of gospel fellowship, but,
 had we no stronger cement than it affords, we could not stand together in the unity,
 through many of those storms and combats with which the Christian traveller meets,
-from within and from without.
+from within and from without.`"
 
 --
 
@@ -247,7 +247,7 @@ so that the offering was one of affection on their part,
 and not merely as made to their teacher`'s friend.
 
 [.old-style]
-=== Clonmell-School to Rebecca Jones of Philadelphia: / On her return from a long and arduous visit to the Churches of the People called Quakers in Europe; sends greeting / After a frequent and sympathetic conflict with this her endeared friend, and instructive companion; / SARAH R. GRUBB, / rejoices in HOPE, / that by the POWER OF OMNIPOTENCE, / and in the Covenant Of Love And Life, / She is now restored to the bosom of the Church in America, / and to the precious society of her most beloved and constant friend, in the Tribulation And Consolation of True Gospel, / Hannah Cathhrall. / Eleventh Month, 1788.
+=== Clonmell-School to Rebecca Jones of Philadelphia: / On her return from a long and arduous visit to the Churches of the People called Quakers in Europe; sends greeting / After a frequent and sympathetic conflict with this her endeared friend, and instructive companion; / SARAH R. GRUBB, / rejoices in HOPE, / that by the POWER OF OMNIPOTENCE, / and in the Covenant Of Love And Life, / She is now restored to the bosom of the Church in America, / and to the precious society of her most beloved and constant friend, in the Tribulation And Consolation of the Gospel, / Hannah Cathrall. / Eleventh Month, 1788.
 
 Shortly after this, in an open conference between Rebecca Jones and Hannah Cathrall,
 as regarded their future mode of living,
@@ -281,8 +281,8 @@ she says,
 in which I have been made a sharer, both in your country and my own,
 my soul worships in the deepest prostration before the throne of boundless goodness;
 adopts the humble inquiry, '`What shall I render unto you, oh Lord,
-for all your benefits?
-and desires to walk in gratitude and humility all the days of my life.`'`"
+for all your benefits?`'
+and desires to walk in gratitude and humility all the days of my life.`"
 
 --
 
@@ -310,8 +310,8 @@ friend and precious companion Christiana Hustler,
 yet it was made more easy than we could have expected,--and so have other
 hard things through the virtue of that love and life without the sensible
 enjoyment of which there is nothing worth desiring to live for.
-Farewell dear Samuel--"`hold fast that which you
-have received--let no man take your crown.`"
+Farewell dear Samuel--'`hold fast that which you
+have received--let no man take your crown.`'`"
 
 [.signed-section-closing]
 I remain in christian sympathy your assured friend,
@@ -526,7 +526,7 @@ D+++.+++ Offley followed in supplication.
 Rebecca Jones To Joseph Williams.
 
 [.signed-section-context-open]
-Philadelphia, 10th mo. 21st, 1783.
+Philadelphia, 10th mo. 21st, 1789.
 
 [.salutation]
 Beloved Joseph,
@@ -599,7 +599,7 @@ To Christiana Hustler she writes:
 3rd mo. 10th, 1790.
 
 "`We have had the company of the female Hibernians`" (Mary Ridgway
-and Jane Watson) in this city since their arrival (except a small
+and Jane Watson) "`in this city since their arrival (except a small
 excursion for a few days to Burlington).
 They labour faithfully and zealously for our good, in public, and privately.
 They have finished an arduous and acceptable visit to the families of
@@ -626,8 +626,8 @@ I was last Second day in our Morning Meeting,
 so dipped into sympathy with our two brethren now in England,
 especially our dear George Dillwyn, that I told friends how I felt,
 and that I did believe the language of their spirits was unto us, as formerly uttered,
-"`Brethren pray for us, that the word of the Lord may have free course, and be glorified,
-even as it is with you.`"
+'`Brethren pray for us, that the word of the Lord may have free course, and be glorified,
+even as it is with you.`'
 It had a baptizing effect on the meeting, and several, after it broke up,
 said they had also been in like manner in company with those two friends.
 
@@ -688,7 +688,7 @@ in return to that gracious Being, who, to magnify his own praise,
 has done marvellously for me, a poor, unworthy creature.
 My bodily health is confirmed; he has made ample provision for this tabernacle; yes,
 he has condescended to make up every deficiency for his mercies`' sake!
-What then shall, or can I render.
+What then shall, or can I render?
 Nothing have I of my own!
 All is of and from his own inexhaustible source,
 who has determined that "`no flesh shall glory in his presence.`"
