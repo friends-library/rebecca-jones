@@ -4,7 +4,7 @@
 1802--1804.
 
 [.chapter-synopsis]
-* Arrival of S. Stevenson and M. Jeffries, and death of the former
+* Arrival of S. Stephenson and M. Jeffries, and death of the former
 * Letters
 * Death of Hannah Price
 * William Jackson
@@ -67,13 +67,13 @@ we may be favoured to make an end like unto theirs.`"
 
 The interment took place in the Fourth street graveyard.
 
-To her friend Mary Bevon she writes 5th mo.
+To her friend Mary Bevan she writes 5th mo.
 1st:
 
 [.embedded-content-document.letter]
 --
 
-"`I by no means wish to take you in any "`snare`" other than
+"`I by no means wish to take you in any '`snare`' other than
 such as true friendship and good old fashioned love dictates,
 I say old fashioned, because you know there is a deal of fancy goods,
 and new fashioned stuffs now a days, brought into use,
@@ -106,12 +106,12 @@ She however continued till the 26th of last month,
 when she departed without sigh or groan, several friends being present.
 She was interred the 29th, after a large and favoured meeting held on the occasion,
 in which her companion, Mary Jeffries was bowed in supplication, and N. Waln, S. Smith,
-M, Swett, etc., appeared in testimony, and W. Savery closed in prayer.
+M+++.+++ Swett, etc., appeared in testimony, and W. Savery closed in prayer.
 From all I can gather,
 I find this dear friend was settled in the belief that
 she should lay down her life in America;
 and she will be long remembered, even as N. Waln testified of her in the meeting.
-"`She was indeed a daughter of consolation, having a sweet, precious, gathering gift.`"
+'`She was indeed a daughter of consolation, having a sweet, precious, gathering gift.`'
 She is now happily released from pain and suffering.
 Her dear companion, who faithfully attended on her,
 is truly an object of tender sympathy, being now left solitary in a strange land.
@@ -122,7 +122,7 @@ not go unrewarded by her good Master,
 to whose dedicated servant she was sincerely attached in life,
 and whom she forsook not in her last moments!`"
 
-I am much of your sentiment respecting Hannah Barnard`'s case.
+"`I am much of your sentiment respecting Hannah Barnard`'s case.
 I do hope the right thing will be done and that your women`'s Yearly
 Meeting will be owned by the presence of the great Head of the Church,
 which is composed of females as well as males,
@@ -130,7 +130,7 @@ who alike have need to move under a sense of their own weakness.
 But why let the tormentor Fear in you predominate?
 Perfect love will cast it out.
 He that fears, says the Apostle, is not made perfect in love.
-And though; as, William Savery says,
+And though, as William Savery says,
 `'tis better to be dumb than to offer the sacrifice of fools,--yet even he often
 declares that obedience is better than either a dumb or foolish sacrifice.
 In short, my dear Mary, `'tis a great lesson, to become a fool;
@@ -149,7 +149,9 @@ has obtained credentials for a visit to your land.`"
 
 --
 
-Fifth month 8th she notes,--"`Died, Hannah, wife of Philip Price,
+Fifth month 8th she notes,--"`Died, Hannah, wife of Philip Price,^
+footnote:[Parents of Philip Price, once superintendent at Westtown.
+Hannah Price was a valued Elder and Mother in Israel.]
 of whom it may be said she was among the meek and merciful,
 and had marked upon her the blessing pronounced upon the peace makers.
 I went with Sarah Harrison and S. Rhoads, to her burial, at Darby, the 10th,
@@ -160,9 +162,7 @@ William Savery had the chief service.`"
 --
 
 [.letter-heading]
-Rebecca Jones To Joseph Williams.^
-footnote:[Parents of Philip Price, once superintendent at Westtown.
-Hannah Price was a valued Elder and Mother in Israel.]
+Rebecca Jones To Joseph Williams.
 
 [.signed-section-context-open]
 Philadelphia, Sixth month 9th, 1802.
@@ -264,7 +264,7 @@ In the beginning of 1834,
 while in the 88th year of his age, he was gathered as a shock of corn fully ripe,
 to the place of his rest, weightily adopting, a few days before his removal,
 the declaration of the Apostle, "`I have fought a good fight, I have kept the faith,
-henceforth there is laid up for me a crown of rejoicing.`"--Ed. Friend`'s Review.]
+henceforth there is laid up for me a crown of rejoicing.`"--Ed. Friends`' Review.]
 When he arrives among you, receive him as a brother beloved,
 "`if you count me a partner.`"
 
@@ -359,7 +359,7 @@ Ninth month 15th:
 [.embedded-content-document.letter]
 --
 
-'`Whether the people were unnecessarily alarmed,
+"`Whether the people were unnecessarily alarmed,
 or by the general removal, under Providence, the progress of the fever was checked,
 I cannot tell, but the contagion has not spread as in `'93, `'97, `'98, and `'99,
 so that there is fresh occasion for grateful,
@@ -568,7 +568,7 @@ as she decided to take her temporary abode in the neighbourhood of Darby,
 from where she writes to K. Howell,
 Ninth month 17th--"`To receive from under your hand an acknowledgment--which
 my own heart has often been sensible of on your account--that '`the
-inestimable blessing of divine aid and support was so richly your experience,
+inestimable blessing of divine aid and support`' was so richly your experience,
 did, on opening the joint salutation of yourself and dear Elizabeth,
 sweetly contrite my spirit; fully believing that,
 as '`Mercy and Goodness have followed us all the days of our
@@ -686,7 +686,7 @@ Her pious reflection, that the Lord was able to deliver them from all their affl
 is fully proved by events to have been entirely just.
 And it was cause of thankfulness to the great Disposer of events,
 that so great a calamity was not permitted to fall on
-the English nation.--Editor of Friend`'s Review.]
+the English nation.--Editor of Friends`' Review.]
 But the Lord is able to deliver them out of all their afflictions--may it be so,
 says my poor soul.`"
 

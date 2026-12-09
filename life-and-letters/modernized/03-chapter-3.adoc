@@ -90,7 +90,7 @@ Phebe Pemberton, Mary Pleasants, Rebecca Jones and Hannah Cathrall, Thomas Ross,
 John Parrish, wife, and sister Patience Marshall, and Mary Compton,
 joined us at the ferry; S. Smith, Mehetabel Jenkins, David Bacon and daughter,
 Joseph Jenks and wife, having crossed before us.
-Mary Armitt, Elizabeth Foulke, Anne and Susanna Diliwyn, Rumford Dawes, and Nancy Emlen,
+Mary Armitt, Elizabeth Foulke, Anne and Susanna Dillwyn, Rumford Dawes, and Nancy Emlen,
 soon overtook us on our arrival at Chester, where we dined,
 and where we found Margaret Haines and son, and Sally Greenleaf.
 Richard Vaux and Elizabeth Roberts, Samuel Elam and Hester Fisher, came in soon after,
@@ -100,9 +100,9 @@ and I believe we had been there more than an hour, when George Dillwyn and wife,
 Margaret Morris and son, Henry Hull and Patty Moore, driven by Richard Wells, arrived.
 Reached Wilmington after 5 o`'clock, and were taken by our kind neighbour, Rumford Dawes,
 to his brother Harvey`'s, where a good cup of tea proved grateful to many.
-At 8 o`'clock there was an evening meeting appointed.
+At 6 o`'clock there was an evening meeting appointed.
 
-"`First day, 7th mo.
+"`First day, 4th mo.
 25th.--We crossed the ferry about 8 a.m., after a very pleasant ride to New Castle,
 had a sitting with our dear friends in a public house,
 after which there was liberty given, and a meeting held in the Courthouse.
@@ -241,7 +241,7 @@ At six o`'clock sounded,
 got 42 fathoms water--shells and rotten brown stones--at seven
 made the land--take it for the start--bearing E. N. E.;
 nine leagues distant.
-Latitude observed 49° 45° North.`"
+Latitude observed 49° 45`' North.`"
 
 Rebecca preserved some of the shells and sand taken at this place,
 a portion of which is still kept.
@@ -362,7 +362,7 @@ and was in my sleep in company with my dear friends at Philadelphia,
 in the enjoyment of sweet unity and fellowship, especially my dear Hannah Cathrall,
 for whose welfare is my soul anxiously solicitous, that she, with myself,
 may be kept near the Lord,
-waiting steadily on him for help and direction in the mot needful time,
+waiting steadily on him for help and direction in the most needful time,
 and that we may be supported, encouraged, and helped, under the present trial,
 and stand so unreservedly dedicated to the Lord`'s will and requirings,
 that the hands of our arms may be made strong for labour in the heavenly vineyard,
@@ -642,7 +642,7 @@ They lived in a spacious complete house.
 William Dillwyn lives elegantly.
 His wife very much like Ruth Richardson.
 
-Lydia Hawkesworth, whom I shall call Catherine Phillips`' Aid de.
+Lydia Hawkesworth, whom I shall call Catherine Phillips`' Aid de
 Camp, is a fine, agreeable person.
 And Esther Tuke is a sort of Princess.
 Samuel Neale looks much as he used to, only a little older.
@@ -719,7 +719,7 @@ as to be able to answer the several queries relative to their situation.`"
 Samuel Neale, in reference to the proposition as opened by these women friends,
 says:--"`The evidence of Truth strongly impressed the minds of
 those present with a sense of their concern being right,
-and Friends concurred so heartily with them,`" that a minute
+and Friends concurred so heartily with them, that a minute
 was made to that purpose at the next sitting of the meeting;
 and a copy of the said minute was handed to the women
 friends by a deputation from the men`'s meeting.

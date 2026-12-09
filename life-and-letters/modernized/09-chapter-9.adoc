@@ -55,7 +55,7 @@ we subjoin a letter written on the morning of her decease.
 --
 
 [.letter-heading]
-To Caspar And Catherine Hainks.
+To Caspar And Catherine Haines.
 
 [.signed-section-context-open]
 Tenth month 3rd, 1793.
@@ -88,7 +88,7 @@ On the 11th of Tenth month, Rebecca Jones was seized with the yellow fever,
 and for two weeks there was little prospect of her recovery.
 Her illness continued for nearly two months, and it may not be out of place to note,
 as an evidence of the difficulty in obtaining aid in this contagious disease,
-that the wages of her nurse was two dollars per diem.
+that the wages of her nurse were two dollars per diem.
 Thomas Scattergood visited her daily, and sometimes frequently during the day;
 and from his diary we quote the following passages:
 
@@ -143,7 +143,7 @@ This sickness, as it proved, was "`not unto death.`"
 About the 1st of Twelfth month, she attended meeting, and, as Thomas Scattergood notes,
 "`bore testimony to the goodness and mercy of God.`"^
 footnote:[On page 61 of the Memoirs of Thomas Scattergood as
-published in "`Friend`'s Library,`" may be seen a weighty
+published in "`Friends`' Library,`" may be seen a weighty
 epistle addressed to him by Rebecca Jones bearing date 5th mo.
 10th, 1794, with the endorsement--"`To be opened when at sea,
 and recurred to in Great Britain and Ireland.`"]
@@ -271,13 +271,13 @@ Rebecca Jones
 --
 
 [.letter-heading]
-To John Gurney Bevan.
+To Joseph Gurney Bevan.
 
 [.signed-section-context-open]
-Philadelphia, 2nd mo. 11th, 1794.
+Philadelphia, 2nd mo. 17th, 1794.
 
 [.salutation]
-Dear Friend John Gurney Bevan,
+Dear Friend Joseph Gurney Bevan,
 
 Your last acceptable letter remains unanswered,
 but you have doubtless heard what a humbling season has in
@@ -515,7 +515,7 @@ in the several sittings of this meeting,
 and are also bound to give thanks to the Father of mercies,
 on hearing that our dear friends Samuel Emlen, John Wigham, Martha Routh, etc.,
 are safely arrived at Boston in New England--so that the exclamation of the
-Royal Psalmist is feelingly adopted by some of our minds,--"`How excellent
+Royal Psalmist is feelingly adopted by some of our minds,--'`How excellent
 is your lovingkindness oh Lord!--therefore the children of men put their
-trust under the shadow of your wings.`"
+trust under the shadow of your wings.`'
 Unto whom we desire to render thanksgiving and praise, both now and forever.`"

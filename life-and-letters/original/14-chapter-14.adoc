@@ -4,7 +4,7 @@
 1802--1804.
 
 [.chapter-synopsis]
-* Arrival of S. Stevenson and M. Jeffries, and death of the former
+* Arrival of S. Stephenson and M. Jeffries, and death of the former
 * Letters
 * Death of Hannah Price
 * William Jackson
@@ -67,13 +67,13 @@ we may be favoured to make an end like unto theirs.`"
 
 The interment took place in the Fourth street graveyard.
 
-To her friend Mary Bevon she writes 5th mo.
+To her friend Mary Bevan she writes 5th mo.
 1st:
 
 [.embedded-content-document.letter]
 --
 
-"`I by no means wish to take thee in any "`snare`" other than
+"`I by no means wish to take thee in any '`snare`' other than
 such as true friendship and good old fashioned love dictates,
 I say old fashioned, because thou knowest there is a deal of fancy goods,
 and new fashioned stuffs now a days, brought into use,
@@ -106,12 +106,12 @@ She however continued till the 26th ultimo, when she departed without sigh or gr
 divers friends being present.
 She was interred the 29th, after a large and favoured meeting held on the occasion,
 in which her companion, Mary Jeffries was bowed in supplication, and N. Waln, S. Smith,
-M, Swett, etc., appeared in testimony, and W. Savery closed in prayer.
+M+++.+++ Swett, etc., appeared in testimony, and W. Savery closed in prayer.
 From all I can gather,
 I find this dear friend was settled in the belief that
 she should lay down her life in America;
 and she will be long remembered, even as N. Waln testified of her in the meeting.
-"`She was indeed a daughter of consolation, having a sweet, precious, gathering gift.`"
+'`She was indeed a daughter of consolation, having a sweet, precious, gathering gift.`'
 She is now happily released from pain and suffering.
 Her dear companion, who faithfully attended on her,
 is truly an object of tender sympathy, being now left solitary in a strange land.
@@ -120,7 +120,7 @@ She has endeared herself, by her humility, to friends here.
 She has a lively gift in the ministry, and will, I believe,
 not go unrewarded by her good Master,
 to whose dedicated servant she was sincerely attached in life,
-and whom she forsook not in her last moments!`"
+and whom she forsook not in her last moments!
 
 I am much of thy sentiment respecting Hannah Barnard`'s case.
 I do hope the right thing will be done and that your women`'s Yearly
@@ -130,14 +130,14 @@ who alike have need to move under a sense of their own weakness.
 But why let the tormentor Fear in thee predominate?
 Perfect love will cast it out.
 He that feareth, saith the Apostle, is not made perfect in love.
-And thoough; as, William Savery says,
+And though, as William Savery says,
 `'tis better to be dumb than to offer the sacrifice of fools,--yet even he often
 declares that obedience is better than either a dumb or foolish sacrifice.
 In short, my dear Mary, `'tis a great lesson, to become a fool;
 and such we must be before we are made truly wise.
 Take heed therefore to the gift thou hast received.
 Do thou let it turn,
-and be willing to turn with it--then whatsoever it doeth and whithersover it turneth,
+and be willing to turn with it--then whatsoever it doeth and whithersoever it turneth,
 it shall prosper.
 See how freely I write to thee.
 It is the fruit of that love,
@@ -149,20 +149,20 @@ has obtained credentials for a visit to your land.`"
 
 --
 
-Fifth month 8th she notes,--"`Died, Hannah, wife of Philip Price,
+Fifth month 8th she notes,--"`Died, Hannah, wife of Philip Price,^
+footnote:[Parents of Philip Price, once superintendent at Westtown.
+Hannah Price was a valued Elder and Mother in Israel.]
 of whom it may be said she was among the meek and merciful,
 and had marked upon her the blessing pronounced upon the peace makers.
 I went with Sarah Harrison and S. Rhoads, to her burial, at Darby, the 10th,
 where a solemn meeting was held.
-Wm, Savery had the chief service.`"
+Wm. Savery had the chief service.`"
 
 [.embedded-content-document.letter]
 --
 
 [.letter-heading]
-Rebecca Jones To Joseph Williams.^
-footnote:[Parents of Philip Price, once superintendent at Westtown.
-Hannah Price was a valued Elder and Mother in Israel.]
+Rebecca Jones To Joseph Williams.
 
 [.signed-section-context-open]
 Philadelphia Sixth month 9th, 1802.
@@ -324,7 +324,7 @@ near to sustain and succor under them all.
 What a blessed privilege this! that "`all the ways of a man
 are before the eyes of the Lord,`" who understandeth every
 secret sigh and silent tear of his humble dependent children.
-To these He never said "`seek ye my face in vain.`'
+To these He never said "`seek ye my face in vain.`"
 So that when restored to thy beloved relatives and friends,
 thou wilt have to publish the Lord`'s gracious dealings, with the voice of thanksgiving,
 and tell of his wondrous works--"`his wonders which thou hast seen in
@@ -351,14 +351,14 @@ Rebecca Jones
 In the Eighth month, 1802, a fever broke out in her neighbourhood,
 by which she notes that the inhabitants were so much terrified
 that "`nearly one third of them removed into the country.`"
-On the 10th she accepted the invitation of her "`faithful, invariable friend,`",
+On the 10th she accepted the invitation of her "`faithful, invariable friend,`"
 the hostess of Edgely, from whose country seat she writes to Sarah Hustler,
 Ninth month 15th:
 
 [.embedded-content-document.letter]
 --
 
-'`Whether the people were unnecessarily alarmed,
+"`Whether the people were unnecessarily alarmed,
 or by the general removal, under Providence, the progress of the fever was checked,
 I cannot tell, but the contagion has not spread as in `'93, `'97, `'98, and `'99,
 so that there is fresh occasion for grateful,
@@ -468,7 +468,7 @@ I do believe, my dear, notwithstanding thou hadst some bitter cups to drink amon
 thy circumspect walking and gospel labours will be long remembered animatingly,
 and thy return to this city be truly acceptable
 to many more than thou hast been acquainted with,
-besides myself and my Bernice Chattin Probably thy tent will be pitched in the old spot,
+besides myself and my Bernice Chattin. Probably thy tent will be pitched in the old spot,
 (Samuel Fisher`'s) a place in which such poor old creatures as I, can use great freedom,
 and from whence the spirit of our dear sister S.
 Stephenson took its flight from sorrow and suffering.
@@ -588,7 +588,7 @@ my trust is in the Lord Almighty, and my mind is stayed upon his eternal arm of 
 who, blessed be his name, hath done great things for me,
 and is worthy of the obedient acknowledgment of my whole life.`"
 
-First month 1st, 1S04. "`I was,`" she notes, "`at our North Meeting,
+First month 1st, 1804. "`I was,`" she notes, "`at our North Meeting,
 being the beginning of another year, and was enabled to express my thoughts thereon.`"
 
 First month 15th. "`First-day.--Had a good meeting this morning.
@@ -601,7 +601,7 @@ to meet him with acceptance both here and forever.`"
 ____
 "`Search, Lord, and purify my heart,
 And make it clean in every part,
-And when '`lis clean, Lord keep it so,
+And when `'tis clean, Lord keep it so,
 For that is more than I can do.`"
 ____
 
@@ -665,7 +665,7 @@ And the consequences of that invasion were not forgotten in the time of George t
 The injury to be apprehended in 1804, from an inundation of foreign invaders,
 was incomparably greater than it could be in 1066. For the
 property which was liable to be plundered or destroyed,
-in the beginning of the ninteenth century, within the limits of a single parish,
+in the beginning of the nineteenth century, within the limits of a single parish,
 was probably greater than could be found in the Island,
 when William landed his Norman host on the coast of Sussex.
 To a mind like that of Rebecca Jones,
@@ -695,7 +695,7 @@ began at 10 and again at 3; both were large and solid sittings.
 15th. Both our meetings were very large--both houses full.
 Second day the 16th. The Meeting for Business commenced and ended on the 20th,
 // lint-disable invalid-characters
-about 1 o`'clock.
+about half past one.
 All the meetings were large and much favoured.`"
 
 "`24th. Martha Routh and M. Mifflin attended our Monthly Meeting.

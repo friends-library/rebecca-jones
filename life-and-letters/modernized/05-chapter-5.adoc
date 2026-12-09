@@ -8,7 +8,7 @@
 * Various letters
 * Lands at Dublin where she visits families
 * Message from Captain Truxton
-* Family visits, at Ballitore and Calleds.
+* Family visits, at Ballitore and Catleds.
 * Remarkable anecdote of George Dillwyn
 * Sarah Grubb arrives
 * Visits families at Lisburn
@@ -51,14 +51,14 @@ I should be glad you would encourage dear Sarah Grubb to move forward.
 Her Robert, I expect, will accompany her over the water.
 Let her know that my heart is nearly united to her.
 I now feel, in this sudden movement,
-the force of the expression--"`You are not your own.`"
+the force of the expression--'`You are not your own.`'
 But if I may in any sort be acknowledged by Him, it matters not,
 whether or not I am owned by Abraham`'s descendants,
 or acknowledged by the nominal lifeless professors of Israel;
 those who are not doing the works of Abraham nor of the wrestling seed.
 Feeling you in the precious heavenly fellowship to be of the seed,
 I freely open my heart to you; you know I love you,
-and wish you all "`joy and peace in believing,`" that you are one of
+and wish you all '`joy and peace in believing,`' that you are one of
 the tried chosen number who will not be forsaken by Him unto the end,
 and in whom he will yet show forth his praise.
 Lift up your head in hope,
@@ -71,7 +71,7 @@ and landed at Rogerson`'s quay.
 Here, on the 20th, they commenced a family visit,
 which was completed on the 14th of Seventh month, comprising "`in all 115 sittings,
 in which, though deeply exercising, at times Truth prevailed, and we enjoyed peace,
-and only +++_______+++ and +++_______+++ refused a visit from us.
+and only +++_______+++ and +++_______+++ refused a visit from us.`"
 
 "`I have been,`" she says, "`without a woman friend, except Sarah Dillwyn,
 who just went to keep me in countenance; yet the Lord has been my helper,
@@ -355,7 +355,7 @@ they shall show forth my praise.`'`"
 Rebecca Jones To Christiana Hustler
 
 [.signed-section-context-open]
-Grange, near Charlmont, 6th mo. 13th, 1785.
+Grange, near Charlmont, 8th mo. 13th, 1785.
 
 [.salutation]
 Dearly Beloved Friend,
@@ -458,12 +458,12 @@ she writes to John Pemberton--"`An opening is made for us through your dedicatio
 and many, both Friends and others, remember you with love and esteem.`"
 
 At Moate they met with Zachariah Dicks, from North Carolina.
-"`I expected,`" says, Rebecca Jones, "`George Dillwyn and he would have united,
+"`I expected,`" says Rebecca Jones, "`George Dillwyn and he would have united,
 but when companions are rightly yoked, great care should be exercised,
 lest a separation do harm;
 and though I stood freely resigned to the thought of our being left, two poor females,
 to struggle alone, yet George did not see his way clearly to join Zachariah Dicks,
-and we parted from him in love and tenderness.^
+and we parted from him in love and tenderness.`"^
 footnote:[George Dillwyn continued with them through their visits in Ireland.]
 After a week spent in Dublin, under great discouragement, she writes from Limerick,
 10th month 10th,
@@ -488,7 +488,7 @@ and was in numerous instances made helpful to her fellow probationers.
 Having taken at Dublin their passage in a collier, bound to Whitehaven,
 they were detained by contrary winds.
 Sarah Grubb says, "`We found it safe to look around us,
-that if any little service was omitted if might then be performed.
+that if any little service was omitted it might then be performed.
 Standing in the resignation, and not being detained of ourselves,
 several opportunities for public and private labour unexpectedly opened,
 generally tending to invite the ignorant,
@@ -529,7 +529,7 @@ it was less necessary for me to write at that time;
 yet feeling increasing affection to you, your family, and other dear friends in Dublin,
 I thought it would not be unacceptable, to hear again from us,
 and how we are at present circumstanced.
-We stayed meeting at Whitehaven, and went to Gray southern that afternoon,
+We stayed meeting at Whitehaven, and went to Graysouthern that afternoon,
 where George Dillwyn finding his way open for a visit to Cumberland, dropped anchor.
 Sally will stay in the neighbourhood until the Quarterly Meeting for that county,
 which is to be held at Wigton, the latter end of this week;
@@ -607,7 +607,7 @@ First month,
 6th.--"`My Hannah Cathrall writes me--'`Society concerns have greatly increased.
 Our Monthly Meeting (North Meeting, Philadelphia,) has become very large;
 but I may truly adopt the Prophet`'s language,
-'`Our joy is not multiplied.`' She laments the ungathered,
+"`Our joy is not multiplied.`"`' She laments the ungathered,
 airy situation of many of the youth,
 and the unskillfulness of some Friends who have undertaken to nurse some of the
 precious lambs who have been immediately called by the heavenly shepherd`'s voice.
@@ -809,7 +809,7 @@ notwithstanding I have had close and deep baptisms to pass through,
 what dear N. Waln uttered when he had quit your borders, except this, which,
 I may say with thankfulness,
 that I have been enabled to keep from complaining to mortals, and, as dear S. F. advised,
-have desired "`no confidant but Eternal Help`"--which help I
+have desired '`no confidant but Eternal Help`'--which help I
 have been made sensible is near the true seed there,
 and will I believe be more signally displayed for its support and preservation,
 even when it may be more signally sought after and implored.
@@ -956,7 +956,7 @@ support beyond all expectation or desert in me.`"
 Rebecca Jones to Christiana Hustler.
 
 [.signed-section-context-open]
-Llanidloes, 29th of 7th mo., 1786.
+Llanidloes, 29th of 4th mo., 1786.
 
 [.salutation]
 My Dear Friend,
@@ -1011,7 +1011,7 @@ in that which is unchangeable; and accept the tenderest salutation I am capable 
 with my desire that grace, mercy and peace may be multiplied to you,
 that you may "`Lift up your head in hope`"--for Infinite Mercy
 does not forget "`the kindness of your youth,
-the love of your espousals "`--and has promised, "`I will not fail you nor forsake you.`"
+the love of your espousals`"--and has promised, "`I will not fail you nor forsake you.`"
 The present sensation is sweet--under it I renewedly
 feel an increase of Gospel union with you,
 and drop my pen, in a reverent hope that "`darkness will be made light before you,
@@ -1042,7 +1042,7 @@ not at all likely to attend the Yearly Meeting there much less get to London.
 --
 
 "`Nathan Dearman,`" she notes,
-"`presented me with a walking stick made of the trunk of an oak tree dugout of a morass,
+"`presented me with a walking stick made of the trunk of an oak tree dug out of a morass,
 at a depth of 10 feet, near Thorne, and supposed to have lain there since the flood.
 Many such have been found, all pointing towards the west.
 The morass contains many thousands of acres, the surface of which, nearly 10 feet deep,
@@ -1099,7 +1099,7 @@ expression of their tender sympathy and concern,
 hoping that you might be favoured with a release from
 the very exercising path in which you have been led.`"
 
-In the epistle of this year from the Womens`' Yearly Meeting of London,
+In the epistle of this year from the Women`'s Yearly Meeting of London,
 to the corresponding body of Philadelphia,
 the services of the women Friends from America are thus acknowledged.
 
@@ -1140,7 +1140,7 @@ and called them out of darkness into his marvellous light.
 
 We are now drawing towards "`Land`'s End,`" and expect to return by Minehead, Bristol, etc.
 My way at present is quite shut up from any immediate prospect of home;
-I hope I may be kept in patience the Lord`'s time, yet confess,
+I hope I may be kept in patience for the Lord`'s time, yet confess,
 the thought of my dear friends leaving me behind is very discouraging.
 The country near the sea is so hilly we cannot be very expeditious.
 
@@ -1551,7 +1551,7 @@ and are better in health than could be expected.
 We had a public meeting at Llandilo, there being only four Friends there--from there,
 going round to avoid the water which by abundant
 rain had rendered going one way dangerous,
-we reached Carmarthenen the largest town we have been in.
+we reached Carmarthen, the largest town we have been in.
 Here there is a Meetinghouse belonging to Friends.
 We held a large and satisfactory meeting on 1st day morning,
 after which (though the people expected another
@@ -1578,7 +1578,7 @@ having only ten miles here,--we got in about twelve o`'clock, and, to our surpri
 as well as mutual comfort, met dear M. Ridgway and companion,
 who were also very low and discouraged,
 having been here waiting about two weeks for fair wind to return home,
-and failed reaching their Half Years Meeting.
+and failed reaching their Half Year`'s Meeting.
 I am now under renewed anxiety about poor William Young, an old man,
 and alone in such inclement weather returning--so that my precious friend
 cannot help sympathizing with me,--and the more so when I tell you,
@@ -1628,7 +1628,7 @@ Rebecca Jones
 Rebecca Jones To Joseph Williams.
 
 [.signed-section-context-open]
-Undercliffe, 1st mo. 4th, 1783.
+Undercliffe, 1st mo. 4th, 1788.
 
 [.salutation]
 Beloved Friend Joseph Williams,
@@ -1716,7 +1716,7 @@ her interest in the "`good cause`" being in various ways evinced.
 Reaching London the 4th of Second month,
 she sat (mostly in silence) the meetings for
 worship and discipline as they came in course,
-and noticing with much satisfaction an advancement
+and noticed with much satisfaction an advancement
 among women Friends in the work of the discipline.
 
 Third month 10th, she writes, "`I am now a prisoner in London,
@@ -1782,7 +1782,7 @@ to give you one more testimony thereof in this way.
 Though it may probably be my last from this shore, yet I shall,
 if favoured to reach my own country, be gratified,
 and rejoice in often interchanging these allowable tokens of mutual affection,
-and hope to be punctual in my remitances for every one that I shall be indulged with,
+and hope to be punctual in my remittances for every one that I shall be indulged with,
 by any one of the inhabitants of that hospitable retreat called Undercliffe,
 where I have been often received, kindly cared for, and tenderly treated,
 far beyond my deserts.

@@ -196,7 +196,7 @@ Rebecca Jones
 Rebecca Jones To Henry Drinker.
 
 [.signed-section-context-open]
-Leiston Abbey, about 17 miles N. E of Woodbridge, 6th mo. 23rd, 1784.
+Leiston Abbey, about 17 miles N. E. of Woodbridge, 6th mo. 23rd, 1784.
 
 Yesterday, after the Quarterly Meeting at Woodbridge, being low, poor and disconsolate,
 I received a few lines from my good neighbour, brother and friend, H. D., which,
@@ -330,7 +330,7 @@ I understand N. W. and Mehetabel Jenkins are gone into Scotland.
 The latter I expect, intends for Ireland.
 I have had no late account from Thomas Ross, whose leg was badly hurt at London.
 George Dillwyn and Samuel Emlen were also there.
-R Wright is still with Martha Routh, in the midland counties, and Patience Brayton,
+R+++.+++ Wright is still with Martha Routh, in the midland counties, and Patience Brayton,
 I hear, is gone back to London.
 
 I note the account of your situation.
@@ -379,7 +379,7 @@ that I have often been on the inquiry,
 and am now informed that you have been led in so singular a line,
 that must have been deeply trying, I know, to you.^
 footnote:[John Pemberton, while on this visit, as well as at some other times,
-found his mind engaged in a manner which has not been common of Latter times,
+found his mind engaged in a manner which has not been common of latter times,
 with ministers of our Religious Society.
 He was not only engaged in the appointment of meetings where no Friends resided,
 and where meetings of Friends had not been previously held,
@@ -413,7 +413,7 @@ Rebecca Jones
 Rebecca Jones To Hannah Cathrall.
 
 [.signed-section-context-open]
-Undercliff, near Bradford, Yorkshire, 8th mo, 6th, 1784.
+Undercliff, near Bradford, Yorkshire, 8th mo., 6th, 1784.
 
 Sitting quietly in my chamber this morning thinking about you, Sally,
 the eldest daughter of my truly kind friend and fellow helper, Christiana Hustler,
@@ -483,7 +483,7 @@ Rebecca Jones
 To Hannah Pemberton, (Wife of John Pemberton, then In England.)
 
 [.signed-section-context-open]
-Undercliff, 8th mo 6th, 1784.
+Undercliff, 8th mo. 6th, 1784.
 
 [.salutation]
 Dear Friend,
@@ -518,7 +518,7 @@ realization of the desire expressed in the closing sentence.
 --
 
 [.letter-heading]
-To Caspar Wistak, M. D.
+To Caspar Wistar, M. D.
 
 [.signed-section-context-open]
 Undercliff, 8th mo. 9th, 1784.
@@ -881,7 +881,7 @@ you are not following cunningly devised fables,
 and often hearing that you are mercifully sustained, is cause of rejoicing to one who,
 according to my measure,
 have often been engaged for your increase in strength and dedication, as well as my own.
-May the lord be near you, your bow and battle axe,
+May the Lord be near you, your bow and battle axe,
 and enable you to finish the work which in His counsel opens to your view,
 that your crown may be weighty and eternal.
 And oh! may I have a place in your brotherly remembrance,
@@ -910,7 +910,7 @@ have been to the Yearly Meetings eastward.
 I am with endeared sisterly affection and sympathy, your poor little friend,
 
 [.signed-section-signature]
-Rebecca Jones
+Rebecca Jones`"
 
 --
 
@@ -1026,7 +1026,7 @@ Sarah Grubb To Rebecca Jones,
 [.signed-section-context-open]
 York, 1st mo. 9th, 1785.
 
-About two weeks ago, being in a distressed, tossed situation of mind,
+"`About two weeks ago, being in a distressed, tossed situation of mind,
 respecting the unsettled prospect of our future residence,
 and finding no clear opening of what might prove our lot,
 either in this land or in Ireland,
@@ -1485,7 +1485,7 @@ and discoveries of his putting forth, is a desirable situation for the mind to c
 as it preserves us from joining with those spirits and things,
 either in ourselves or others,
 which we have once seen to be in the degeneracy from the pure life;
-and enables to possess the vessel in sanctification and honour.
+and enables to possess the vessel in sanctification and honour.`"
 
 --
 
@@ -1553,11 +1553,11 @@ that is to say,
 all our little band of seven that came over sea
 together,--was it not worthy of thankful commemoration?
 Without adverting to the circumstance till we all got there,
-we found it was just one year to a day, no about the same hour of the day,
+we found it was just one year to a day, no, about the same hour of the day,
 that we landed at Gravesend.
 Our hearts were sweetly melted together when I mentioned it;
 we were made thankfully to acknowledge that we had '`lacked
-nothing`' and we could unitedly set up our Ebenezer.
+nothing`' and we could unitedly set up our Ebenezer.`"
 
 --
 
